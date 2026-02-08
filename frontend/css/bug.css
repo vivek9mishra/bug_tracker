@@ -1,0 +1,174 @@
+:root {
+  --primary: #5DADE2;
+  --background: #EBF5FB;
+  --accent: #48C9B0;
+}
+
+/* ===== General ===== */
+body {
+  display: flex;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  min-height: 100vh;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 220px;
+  background: var(--primary);
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  flex: 1;
+  margin-left: 220px;      /* sidebar space */
+  padding: 20px;
+  box-sizing: border-box;
+  min-width: 0;            /* VERY IMPORTANT */
+}
+
+/* ===== Form ===== */
+.add-bug {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-bug input,
+.add-bug select,
+.add-bug button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.add-bug input,
+.add-bug select {
+  flex: 1 1 200px;
+  min-width: 180px;
+}
+
+.add-bug button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  flex: 0 0 auto;
+  align-self: flex-start;
+}
+
+.add-bug button:hover {
+  background: #2bbfa3;
+}
+
+/* ===== Table Panel ===== */
+#bug-list-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;        /* key fix */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;        /* scroll instead of breaking */
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: var(--primary);
+  color: white;
+}
+
+td button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+td button:hover {
+  opacity: 0.8;
+}
+
+/* ===== RESPONSIVE (SIDEBAR FIXED) ===== */
+@media (max-width: 1024px) {
+  .main-content {
+    padding: 15px;
+  }
+
+  .add-bug input,
+  .add-bug select {
+    flex: 1 1 100%;
+  }
+
+  .add-bug button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  /* sidebar bilkul nahi hilegi */
+  .sidebar {
+    position: fixed;
+    width: 220px;
+    height: 100vh;
+  }
+
+  .main-content {
+    margin-left: 220px;
+    padding: 12px;
+  }
+
+  .add-bug {
+    flex-direction: column;
+  }
+
+  .add-bug input,
+  .add-bug select,
+  .add-bug button {
+    width: 100%;
+  }
+
+  table {
+    min-width: 650px;
+  }
+} 

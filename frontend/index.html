@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bug Tracker | Auth</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body class="auth-body">
+
+  <div class="login-card">
+    <h2 id="formTitle">Login</h2>
+    <p id="formSubtitle">Login to continue</p>
+
+    <input type="email" id="email" placeholder="Email" />
+
+    <input type="password" id="password" placeholder="Password" />
+
+    <!-- Signup only fields -->
+    <input type="text" id="name" placeholder="Full Name" class="hidden" />
+
+    <input type="date" id="dob" class="hidden" />
+
+    <input type="tel" id="contact" placeholder="Contact Number" class="hidden" />
+
+    <!-- In-app popup message -->
+    <div id="popup" class="popup hidden"></div>
+
+    <button type="button" id="authBtn">Login</button>
+
+    <p class="toggle-text">
+      <span id="toggleText">New here?</span>
+      <a href="#" id="toggleAuth">Create account</a>
+    </p>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

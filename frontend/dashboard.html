@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bug Tracker | Dashboard</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2 class="logo">BugTracker</h2>
+    <nav>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="bug.html">Bugs</a>
+      <a href="kanban.html">Kanban Board</a>
+      <a href="index.html" id="logoutBtn">Logout</a>
+    </nav>
+</aside>
+
+  <!-- MAIN -->
+  <div class="main">
+ 
+    <!-- HEADER -->
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <div class="user-info">
+        <span id="userRole"></span>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <section class="content">
+
+      <!-- STATS -->
+      <div class="stats">
+
+        <div class="card">
+          <h3>Open Bugs</h3>
+          <p id="openBugs">0</p>
+        </div>
+        <div class="card">
+          <h3>In Progress</h3>
+          <p id="inProgress">0</p>
+        </div>
+        <div class="card">
+          <h3>Closed</h3>
+          <p id="closedBugs">0</p>
+        </div>
+      </div>
+
+      <!-- RECENT ISSUES -->
+      <div class="panel">
+        <h2>Recent Bugs</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Status</th>
+              <th>Priority</th>
+            </tr>
+          </thead>
+          <tbody id="recentIssues">
+            <!-- backend se aayega -->
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

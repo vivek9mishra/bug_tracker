@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bug Tracker | Kanban Board</title>
+  <link rel="stylesheet" href="css/kanban.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2 class="logo">BugTracker</h2>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="bug.html">Bugs</a>
+      <a href="kanban.html" class="active">Kanban Board</a>
+      <a href="index.html" id="logoutBtn">Logout</a>
+    </nav>
+</aside> 
+
+  <!-- CONTENT -->
+  <div class="content">
+    <h1>Kanban Board</h1>
+
+    <div class="kanban-board">
+
+      <div class="column" id="open"
+           ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h3>Open</h3>
+        <div class="cards"></div>
+      </div>
+
+      <div class="column" id="inProgress"
+           ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h3>In Progress</h3>
+        <div class="cards"></div>
+      </div>
+
+      <div class="column" id="closed"
+           ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h3>Closed</h3>
+        <div class="cards"></div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="js/kanban.js"></script>
+</body>
+</html>

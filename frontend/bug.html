@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Tracker | Bug</title>
+    <link rel="stylesheet" href="css/bug.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<aside class="sidebar">
+    <h2 class="logo">BugTracker</h2>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="bug.html" class="active">Bugs</a>
+      <a href="kanban.html">Kanban Board</a>
+      <a href="index.html" id="logoutBtn">Logout</a>
+    </nav>
+</aside>
+
+<div class="main-content">
+<h1>Bugs</h1>
+
+<form id="bug-form" class="add-bug">
+  <input type="text" id="bug-title" name="title" placeholder="Bug Title" required>
+  <input type="text" id="bug-description" name="description" placeholder="Description" required>
+  <select id="bug-priority" required>
+    <option value="" disabled selected>Priority</option>
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+    </select>
+
+    <select id="bug-status" required>
+        <option value="" disabled selected>Status</option>
+        <option value="open">Open</option>
+        <option value="inProgress">In Progress</option>
+        <option value="closed">Closed</option>
+    </select>
+  <button type="submit">Add Bug</button>
+</form>
+
+<div id="bug-list-container">
+  <table id="bug-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Priority</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+</div>
+
+<script src="js/bug.js"></script>
+</body>
+</html>
